@@ -6,7 +6,7 @@ event itself fell on 4–5 December, the reporting / development dated
 6 December is what the image carries (same convention as the 4 December
 entry: the Nvidia hearing of 3 Dec was carried as reported on 4 Dec).
 
-## Lead
+## Lead stories
 
 1. **F-16 down near Hormuz; pilot rescued by drone boat** — A US Air
    Force F-16 went down near the Strait of Hormuz off the coast of Oman
@@ -24,7 +24,7 @@ entry: the Nvidia hearing of 3 Dec was carried as reported on 4 Dec).
    were killed in the strike in all, including two children, medics say.
    Source: Associated Press / Reuters, 6 Dec 2026.
 
-## Mid row
+## Second row
 
 3. **Eight hostages killed in attack on Pakistan mine** — Separatist
    militants stormed Barrick's Reko Diq copper-and-gold project in
@@ -44,7 +44,7 @@ entry: the Nvidia hearing of 3 Dec was carried as reported on 4 Dec).
    Saturday, the first US military execution in 65 years.
    Source: Associated Press, 6 Dec 2026.
 
-## Bottom row
+## Third row
 
 6. **CIA: Putin unlikely to seek peace before spring** — CIA Director
    John Ratcliffe said Vladimir Putin is unlikely to pursue a diplomatic
@@ -70,7 +70,7 @@ entry: the Nvidia hearing of 3 Dec was carried as reported on 4 Dec).
    about two billion stars.
    Source: ESA, reported 6 Dec 2026.
 
-## Sourcing notes
+## How it was sourced
 
 - Headlines were gathered from live news search on 6 Dec 2026 (AP wire
   items, Reuters, CNN, plus same-day briefs). Where two sources
@@ -82,5 +82,5 @@ entry: the Nvidia hearing of 3 Dec was carried as reported on 4 Dec).
   late on 4 Dec and was reported on 6 Dec. The Hasan execution took
   place on Saturday 5 Dec and was reported on 6 Dec. The Gambia voted
   on Saturday 5 Dec; the count was reported on 6 Dec.
-- Nothing in the image is speculation presented as fact, and no chart or
-  statistic is drawn: the image is typography only.
+- The picture states nothing as fact that was not reported that day;
+  it draws no chart and no statistic — type only.
